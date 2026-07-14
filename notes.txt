@@ -1,1 +1,3 @@
 Hello Git!
+this my second strave
+3 strave
