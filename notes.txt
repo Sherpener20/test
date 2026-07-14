@@ -2,4 +2,4 @@ Hello Git!
 this my second strave
 3 strave
 Login from feature branch
-
+bug fixed
